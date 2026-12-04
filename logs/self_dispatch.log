@@ -250,3 +250,4 @@
 2026-12-03T21:00:02Z dow=4 hour=19 decision=dispatched spacing_age_minutes=
 2026-12-04T08:43:41Z dow=5 hour=08 decision=skipped_window spacing_age_minutes=
 2026-12-04T21:00:26Z dow=5 hour=21 decision=skipped_window spacing_age_minutes=
+2026-12-04T21:00:02Z dow=5 hour=20 decision=dispatched spacing_age_minutes=
