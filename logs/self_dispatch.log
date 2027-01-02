@@ -301,3 +301,4 @@
 2027-01-01T19:34:42Z dow=5 hour=19 decision=skipped_spacing spacing_age_minutes=0
 2027-01-01T19:34:19Z dow=5 hour=19 decision=dispatched spacing_age_minutes=
 2027-01-01T19:42:02Z dow=5 hour=19 decision=skipped_spacing spacing_age_minutes=7
+2027-01-02T00:55:50Z dow=6 hour=00 decision=skipped_window spacing_age_minutes=
